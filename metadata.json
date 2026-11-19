@@ -1,0 +1,6 @@
+{
+  "name": "Tontine Pro",
+  "description": "Gérez vos tontines facilement en Côte d'Ivoire — suivi des cotisations en FCFA, tours automatiques et paiement Mobile Money.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
